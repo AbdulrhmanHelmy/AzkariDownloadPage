@@ -1,0 +1,9 @@
+# Allow all user agents to crawl the site
+User-agent: *
+Allow: /
+
+# Point to the sitemap
+Sitemap: https://azkari-app.com/sitemap.xml
+
+# Crawl-delay for better server performance
+Crawl-delay: 1
